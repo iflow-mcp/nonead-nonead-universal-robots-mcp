@@ -1,5 +1,5 @@
 [project]
-name = "nonead-universal-robots-mcp"
+name = "iflow-mcp_nonead_nonead-universal-robots-mcp"
 version = "0.1.4"
 description = "Nonead Universal Robots MCP"
 readme = "README.md"
